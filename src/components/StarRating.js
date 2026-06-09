@@ -18,10 +18,12 @@ function StarRating({ openDialog }) {
         <section className="card">
 
             <h1>Rating System</h1>
-
-            <div className="image-box">
-                <img src="/image/image.png" alt="Rate" />
-            </div>
+<div className="image-box">
+    <img
+  src={process.env.PUBLIC_URL + "/image/image2.png"}
+  alt="image"
+/>
+</div>
 
             <div className="stars">
                 {[1,2,3,4,5].map((star) => (
