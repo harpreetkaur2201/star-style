@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/star-style/static/css/main.615e9fcc.css",
+    "main.js": "/star-style/static/js/main.f2b3bc9b.js",
+    "index.html": "/star-style/index.html",
+    "main.615e9fcc.css.map": "/star-style/static/css/main.615e9fcc.css.map",
+    "main.f2b3bc9b.js.map": "/star-style/static/js/main.f2b3bc9b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.615e9fcc.css",
+    "static/js/main.f2b3bc9b.js"
+  ]
+}
