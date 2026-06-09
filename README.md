@@ -2,7 +2,7 @@
 
 This is a simple React application. It allows users to rate an image using a 5-star rating system and view their selection inside a dialog box.
 
-## Live Link [Rating Time](https://harpreetkaur2201.github.io/RatingStar/)
+## Live Link [Rating Time](https://harpreetkaur2201.github.io/star-style/)
 
 ## Features
 
